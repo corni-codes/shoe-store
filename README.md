@@ -13,7 +13,7 @@ The platform allows customers to browse products, explore categories, view produ
 
 ### Shop Page
 
-![Deboss Footwear Shop](shop.jpg)
+![Deboss Footwear Shop](shop.jpeg)
 
 ### Cart Page
 
