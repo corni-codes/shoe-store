@@ -17,7 +17,7 @@ The platform allows customers to browse products, explore categories, view produ
 
 ### Cart Page
 
-![Deboss Footwear Cart](cart.jpg)
+![Deboss Footwear Cart](cart.jpeg)
 
 ### Order History
 
