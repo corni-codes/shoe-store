@@ -21,11 +21,11 @@ The platform allows customers to browse products, explore categories, view produ
 
 ### Order History
 
-![Deboss Footwear Orders](order.jpg)
+![Deboss Footwear Orders](order.jpeg)
 
 ### Custom Order Enquiries
 
-![Deboss Footwear Custom Order](custom-order.jpg)
+![Deboss Footwear Custom Order](custom-order.jpeg)
 
 ## Technology Stack
 
