@@ -9,7 +9,7 @@ The platform allows customers to browse products, explore categories, view produ
 
 ## Homepage Preview
 
-<img src="homepage.jpg" alt="Homepage" width="600" height="350">
+<img src="homepage.jpg" alt="Homepage" width="600" height="500">
 
 ### Shop Page
 
