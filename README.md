@@ -9,7 +9,7 @@ The platform allows customers to browse products, explore categories, view produ
 
 ## Homepage Preview
 
-![Deboss Footwear Homepage](homepage.jpg)
+<img src="homepage.jpg" alt="Homepage" width="600">
 
 ### Shop Page
 
